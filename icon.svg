@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Office board icon">
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="#14171c" stroke="#3a4150" stroke-width="2"/>
+  <!-- four desk cells, seen from above -->
+  <rect x="13" y="13" width="17" height="17" rx="3" fill="none" stroke="#c7d0de" stroke-width="2"/>
+  <rect x="34" y="13" width="17" height="17" rx="3" fill="none" stroke="#c7d0de" stroke-width="2"/>
+  <rect x="13" y="34" width="17" height="17" rx="3" fill="none" stroke="#c7d0de" stroke-width="2"/>
+  <rect x="34" y="34" width="17" height="17" rx="3" fill="#1d232c" stroke="#5cc8ff" stroke-width="2"/>
+  <!-- desk marks -->
+  <path d="M17 18h9" stroke="#7f8899" stroke-width="2" stroke-linecap="round"/>
+  <path d="M38 18h9" stroke="#7f8899" stroke-width="2" stroke-linecap="round"/>
+  <path d="M17 39h9" stroke="#7f8899" stroke-width="2" stroke-linecap="round"/>
+  <!-- one person at the lit desk -->
+  <circle cx="42.5" cy="42.5" r="4.5" fill="#5cc8ff"/>
+</svg>

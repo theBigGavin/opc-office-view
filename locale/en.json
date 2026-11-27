@@ -1,0 +1,10 @@
+{
+  "meta.title": "OPC Transparent Office",
+  "meta.description": "Embeds the OPC (one-person company) transparent office dashboard inside the DSH web UI: a floating button in the corner opens a draggable panel. The address is yours to change.",
+  "panel.title": "OPC Transparent Office / OPC 透明办公室",
+  "panel.open": "Open the office dashboard",
+  "panel.close": "Close panel",
+  "panel.openInNewTab": "Open in a new tab",
+  "panel.urlPlaceholder": "Dashboard URL, empty restores the default",
+  "panel.fallbackNote": "The dashboard could not be embedded here (framing refused, or the page is unreachable). Use the button in the top-right to open it in a new tab."
+}

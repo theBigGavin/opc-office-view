@@ -1,0 +1,10 @@
+{
+  "meta.title": "OPC 透明办公室",
+  "meta.description": "在 DSH 网页界面里内嵌 OPC（一人公司）透明办公室看板：右下角悬浮按钮，点开是可拖动的浮动面板，地址可以换成自己的。",
+  "panel.title": "OPC 透明办公室 / OPC Transparent Office",
+  "panel.open": "打开办公室看板",
+  "panel.close": "关闭面板",
+  "panel.openInNewTab": "在新标签页打开",
+  "panel.urlPlaceholder": "看板地址，留空则用默认地址",
+  "panel.fallbackNote": "看板页面没能在浏览器里嵌入（可能被对方拒绝被嵌入，或网络不可达）。可以点右上角在新标签页打开。"
+}

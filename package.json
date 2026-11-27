@@ -1,0 +1,57 @@
+{
+  "name": "opc-office-view",
+  "version": "0.1.0",
+  "description": "DSH plugin that embeds the OPC (one-person company) transparent office dashboard in the web UI as a floating panel.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web"
+    },
+    "displayName": "OPC 透明办公室",
+    "description": "在 DSH 网页界面内嵌 OPC 透明办公室看板：右下角悬浮按钮，点开是可拖动的浮动面板，面板内是办公室看板页面。地址可换成自己的。",
+    "icon": "./icon.svg"
+  },
+  "engines": {
+    "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.0"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "office",
+    "dashboard",
+    "transparency"
+  ],
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/theBigGavin/opc-office-view.git"
+  },
+  "homepage": "https://github.com/theBigGavin/opc-office-view#readme",
+  "bugs": {
+    "url": "https://github.com/theBigGavin/opc-office-view/issues"
+  }
+}
