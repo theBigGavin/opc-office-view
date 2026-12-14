@@ -68,3 +68,11 @@ See [DEV.md](DEV.md) for local development and configuration.
 The embedded board iframe is the plugins only network activity. No telemetry, no analytics, no background requests.
 
 Release history: [CHANGELOG.md](CHANGELOG.md).
+
+## Features
+
+- Floating button at the bottom-right of the DSH web UI opens a draggable panel
+- The panel embeds your OPC transparent office board (read-only) in an iframe
+- Address bar inside the panel; the URL persists across sessions
+- Graceful fallback with an \"open in new tab\" link when the board refuses framing
+- Bilingual (zh/en) UI strings, zero runtime dependencies
