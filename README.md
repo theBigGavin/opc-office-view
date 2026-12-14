@@ -20,7 +20,9 @@ Then restart the DSH web profile so the client bundle picks the plugin up.
 
 安装后请重启 DSH 的 web profile，客户端才会装载这个插件。
 
-*npm package: coming — the GitHub install path above is the supported one.*
+固定版本可从 [Releases](https://github.com/theBigGavin/opc-office-view/releases) 下载 tarball 后本地安装；最新功能直接走上面的 GitHub 安装路径。
+
+*npm package: coming — the GitHub install path above is the supported one. 开源内测免费；托管版筹备中。*
 
 ## Usage
 
@@ -58,3 +60,19 @@ Strings go through locale keys (`meta.*`, `panel.*`) with `locale/zh.json` and `
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+See [DEV.md](DEV.md) for local development and configuration.
+
+## Privacy
+
+The embedded board iframe is the plugins only network activity. No telemetry, no analytics, no background requests.
+
+Release history: [CHANGELOG.md](CHANGELOG.md).
+
+## Features
+
+- Floating button at the bottom-right of the DSH web UI opens a draggable panel
+- The panel embeds your OPC transparent office board (read-only) in an iframe
+- Address bar inside the panel; the URL persists across sessions
+- Graceful fallback with an \"open in new tab\" link when the board refuses framing
+- Bilingual (zh/en) UI strings, zero runtime dependencies
