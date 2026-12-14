@@ -66,3 +66,5 @@ See [DEV.md](DEV.md) for local development and configuration.
 ## Privacy
 
 The embedded board iframe is the plugins only network activity. No telemetry, no analytics, no background requests.
+
+Release history: [CHANGELOG.md](CHANGELOG.md).
