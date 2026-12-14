@@ -62,3 +62,7 @@ Strings go through locale keys (`meta.*`, `panel.*`) with `locale/zh.json` and `
 MIT — see [LICENSE](LICENSE).
 
 See [DEV.md](DEV.md) for local development and configuration.
+
+## Privacy
+
+The embedded board iframe is the plugins only network activity. No telemetry, no analytics, no background requests.
