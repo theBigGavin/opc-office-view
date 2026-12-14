@@ -60,3 +60,5 @@ Strings go through locale keys (`meta.*`, `panel.*`) with `locale/zh.json` and `
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+See [DEV.md](DEV.md) for local development and configuration.
